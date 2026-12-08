@@ -95,5 +95,113 @@
     "Service_Area": "Fort Wayne and surrounding areas",
     "Testimonial": "",
     "ID": "remodel-fort-wayne-jason-francisco"
+  },
+  {
+    "Company": "Aardvark Home Inspectors, Inc.",
+    "Contact": "",
+    "email": "customercare@aardvarkfortwayne.com",
+    "number": "",
+    "Main Location": "46818",
+    "Category": "Home Inspector",
+    "Specialty": "Home inspections.",
+    "Service_Area": "Fort Wayne area",
+    "Testimonial": "",
+    "Rating": 5
+  },
+  {
+    "Company": "Titus and Son's Electric",
+    "Contact": "Sam Titus",
+    "email": "titus.sonselectric@gmail.com",
+    "number": "(260) 336-4663",
+    "Main Location": "46714",
+    "Category": "Electrician",
+    "Specialty": "Residential and commercial electrical services. Contact for emergency availability.",
+    "Service_Area": "Northern Indiana",
+    "Testimonial": "Clear communication from the first call through project completion.",
+    "Rating": 5
+  },
+  {
+    "Company": "Metropolitan Title",
+    "Contact": "Leah Graham",
+    "email": "lgraham@metrotci.com",
+    "number": "(260) 705-1418",
+    "Main Location": "46825",
+    "Category": "Title Company",
+    "Specialty": "Title services for real estate transactions.",
+    "Service_Area": "Fort Wayne area",
+    "Testimonial": "One of my preferred title contacts.",
+    "Rating": 5
+  },
+  {
+    "Company": "Intteg Home Inspection",
+    "Contact": "Doug Brenneke",
+    "email": "doug@intteghomeinspection.com",
+    "number": "(260) 750-1115",
+    "Main Location": "46805",
+    "Category": "Home Inspector",
+    "Specialty": "Home inspections.",
+    "Service_Area": "Northern Indiana",
+    "Testimonial": "A go-to contact for quality work.",
+    "Rating": 5
+  },
+  {
+    "Company": "Structural Engineering Services",
+    "Contact": "Ken Hess",
+    "email": "khess@structuralengr.com",
+    "number": "(260) 582-6039",
+    "Main Location": "46845",
+    "Category": "Home Inspector",
+    "Specialty": "Structural engineering services.",
+    "Service_Area": "Fort Wayne area",
+    "Testimonial": "Reliable.",
+    "Rating": 5
+  },
+  {
+    "Company": "Best Contracting Plumbing Services",
+    "Contact": "Nick Best",
+    "email": "Nbestcontractingllc@yahoo.com",
+    "number": "(260) 387-9664",
+    "Main Location": "46825",
+    "Category": "Plumbing",
+    "Specialty": "Residential and commercial plumbing repairs and installations.",
+    "Service_Area": "Fort Wayne and surrounding areas",
+    "Testimonial": "Licensed plumbing contractor.",
+    "Rating": 5
+  },
+  {
+    "Company": "Community State Bank",
+    "Contact": "Leo Phillips",
+    "email": "leop@csbemail.com",
+    "number": "(260) 402-4284",
+    "Main Location": "46845",
+    "Category": "Mortgage Lender",
+    "Specialty": "Mortgage and business financing. Contact Leo for current loan programs and local assistance options.",
+    "Service_Area": "Northeast Indiana",
+    "Testimonial": "Works well with investors.",
+    "Rating": 5
+  },
+  {
+    "Company": "Todd Spade Heating & Cooling",
+    "Contact": "Todd Spade",
+    "email": "",
+    "number": "(260) 625-5300",
+    "Main Location": "46814",
+    "Category": "HVAC",
+    "Specialty": "Heating and air conditioning service, repairs, and installation.",
+    "Service_Area": "Fort Wayne",
+    "Testimonial": "I recommend Todd for being professional and fair.",
+    "Rating": 5
+  },
+  {
+    "Company": "Three Rivers Federal Credit Union",
+    "Contact": "AJ (Alyssa Jay)",
+    "email": "ajay@trfcu.org",
+    "number": "(260) 312-0079",
+    "Main Location": "46801",
+    "Category": "Mortgage Lender",
+    "Specialty": "Residential mortgage lending.",
+    "Service_Area": "Northeast Indiana",
+    "Testimonial": "",
+    "ID": "3rivers-federal-credit-union-alyssa-jay"
   }
 ]
