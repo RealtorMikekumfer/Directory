@@ -12,43 +12,6 @@
     "Rating": 5
   },
   {
-    "Company": "VSI Home Lending",
-    "Contact": "Dave Gibson",
-    "email": "dgibson.vsi@polarishfc.com",
-    "number": "(260) 418-9355",
-    "Main Location": "46825",
-    "Category": "Mortgage Lender",
-    "Specialty": "Mortgage lending. Contact Dave to discuss your financing options.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "Patient and professional.",
-    "Rating": 4,
-    "ID": "vsi-home-lending-dave-gibbson"
-  },
-  {
-    "Company": "Aardvark Home Inspectors, Inc.",
-    "Contact": "",
-    "email": "customercare@aardvarkfortwayne.com",
-    "number": "",
-    "Main Location": "46818",
-    "Category": "Home Inspector",
-    "Specialty": "Home inspections.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "",
-    "Rating": 5
-  },
-  {
-    "Company": "Titus and Son's Electric",
-    "Contact": "Sam Titus",
-    "email": "titus.sonselectric@gmail.com",
-    "number": "(260) 336-4663",
-    "Main Location": "46714",
-    "Category": "Electrician",
-    "Specialty": "Residential and commercial electrical services. Contact for emergency availability.",
-    "Service_Area": "Northern Indiana",
-    "Testimonial": "Clear communication from the first call through project completion.",
-    "Rating": 5
-  },
-  {
     "Company": "Brick by Brick Inspections",
     "Contact": "Michael Foust",
     "email": "brickbybrickfw@gmail.com",
@@ -58,67 +21,6 @@
     "Specialty": "Home inspections. Contact Michael Foust for current guarantee details.",
     "Service_Area": "Fort Wayne area",
     "Testimonial": "Helpful and informative, with clear explanations of issues and possible repairs.",
-    "Rating": 5
-  },
-  {
-    "Company": "Your Environmental Services- LLC",
-    "Contact": "Noah Couch",
-    "email": "noah@yeslabsllc.com",
-    "number": "260-458-4184",
-    "Main Location": "46818",
-    "Category": "Home Inspector",
-    "Specialty": "Water, radon, and mold testing.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "",
-    "Rating": 4
-  },
-  {
-    "Company": "Metropolitan Title",
-    "Contact": "Leah Graham",
-    "email": "lgraham@metrotci.com",
-    "number": "(260) 705-1418",
-    "Main Location": "46825",
-    "Category": "Title Company",
-    "Specialty": "Title services for real estate transactions.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "One of my preferred title contacts.",
-    "Rating": 5
-  },
-  {
-    "Company": "Approved Mortgage",
-    "Contact": "Adam Quaintance",
-    "email": "aquaintance@approvedmortgage.com",
-    "number": "419-487-3040",
-    "Main Location": "46748",
-    "Category": "Mortgage Lender",
-    "Specialty": "Mortgage financing options. Contact Adam to discuss your situation.",
-    "Service_Area": "Fort Wayne and surrounding areas",
-    "Testimonial": "",
-    "Rating": 4,
-    "ID": "approved-mortgagee-adam-quaintance"
-  },
-  {
-    "Company": "Union Home Mortgage",
-    "Contact": "Luke Feliciano",
-    "email": "lfeliciano@uhm.com",
-    "number": "201-394-8763",
-    "Main Location": "46845",
-    "Category": "Mortgage Lender",
-    "Specialty": "Mortgage lending. Contact Luke for current loan options.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "",
-    "Rating": 4
-  },
-  {
-    "Company": "Three Rivers Federal Credit Union",
-    "Contact": "Tyra Timmerman",
-    "email": "ttimmerman@trfcu.org",
-    "number": "260-385-4588",
-    "Main Location": "46801",
-    "Category": "Mortgage Lender",
-    "Specialty": "Mortgage lending.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "Clear communication and information that is easy to understand.",
     "Rating": 5
   },
   {
@@ -135,30 +37,6 @@
     "ID": "independant-roofing-contractor-rick-collins"
   },
   {
-    "Company": "Intteg Home Inspection",
-    "Contact": "Doug Brenneke",
-    "email": "doug@intteghomeinspection.com",
-    "number": "(260) 750-1115",
-    "Main Location": "46805",
-    "Category": "Home Inspector",
-    "Specialty": "Home inspections.",
-    "Service_Area": "Northern Indiana",
-    "Testimonial": "A go-to contact for quality work.",
-    "Rating": 5
-  },
-  {
-    "Company": "Structural Engineering Services",
-    "Contact": "Ken Hess",
-    "email": "khess@structuralengr.com",
-    "number": "(260) 582-6039",
-    "Main Location": "46845",
-    "Category": "Home Inspector",
-    "Specialty": "Structural engineering services.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "Reliable.",
-    "Rating": 5
-  },
-  {
     "Company": "Koala Insulation",
     "Contact": "Randy Eaton",
     "email": "reaton@koalainsulation.com",
@@ -169,42 +47,6 @@
     "Service_Area": "Fort Wayne and surrounding areas",
     "Testimonial": "Professional service and clear communication.",
     "Rating": 5
-  },
-  {
-    "Company": "Best Contracting Plumbing Services",
-    "Contact": "Nick Best",
-    "email": "Nbestcontractingllc@yahoo.com",
-    "number": "(260) 387-9664",
-    "Main Location": "46825",
-    "Category": "Plumbing",
-    "Specialty": "Residential and commercial plumbing repairs and installations.",
-    "Service_Area": "Fort Wayne and surrounding areas",
-    "Testimonial": "Licensed plumbing contractor.",
-    "Rating": 5
-  },
-  {
-    "Company": "T&D Service Solutions",
-    "Contact": "Toby Jordan",
-    "email": "Tdservicesolutions1@gmail.com",
-    "number": "(260) 226-0614",
-    "Main Location": "46825",
-    "Category": "Plumbing",
-    "Specialty": "Bathroom remodels, water heater and water softener replacement, leak repairs, and sump pumps.",
-    "Service_Area": "Fort Wayne and surrounding areas",
-    "Testimonial": "Residential plumbing repairs and replacements.",
-    "Rating": 4
-  },
-  {
-    "Company": "North Side Plumbing & Heating",
-    "Contact": "Service Team",
-    "email": "info@northsideplumbingfw.com",
-    "number": "(260) 483-0572",
-    "Main Location": "46805",
-    "Category": "Plumbing",
-    "Specialty": "Plumbing and heating services.",
-    "Service_Area": "Northeast Indiana",
-    "Testimonial": "Established in 1929.",
-    "Rating": 4
   },
   {
     "Company": "Steve's",
@@ -219,54 +61,6 @@
     "Rating": 5
   },
   {
-    "Company": "Bone Dry Roofing",
-    "Contact": "Service Team",
-    "email": "info@bonedry.com",
-    "number": "(260) 267-6189",
-    "Main Location": "46808",
-    "Category": "Roofing",
-    "Specialty": "Roofing repairs and replacement, plus exterior services.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "Roofing and exterior services for homes and businesses.",
-    "Rating": 4
-  },
-  {
-    "Company": "Diamond Homescapes",
-    "Contact": "Toby Clark",
-    "email": "info@diamondhomescapes.com",
-    "number": "(260) 580-7658",
-    "Main Location": "46748",
-    "Category": "Landscaping",
-    "Specialty": "Decks, fences, and hardscaping.",
-    "Service_Area": "Huntertown and Allen County",
-    "Testimonial": "Outdoor construction and hardscaping services.",
-    "Rating": 4
-  },
-  {
-    "Company": "Kicking Grass Turf Management",
-    "Contact": "Service Team",
-    "email": "info@kickinggrass.com",
-    "number": "(260) 450-5156",
-    "Main Location": "46748",
-    "Category": "Landscaping",
-    "Specialty": "Custom lawn and turf maintenance.",
-    "Service_Area": "Fort Wayne and surrounding areas",
-    "Testimonial": "Professional turf management.",
-    "Rating": 4
-  },
-  {
-    "Company": "Environmental Management Specialists",
-    "Contact": "Service Team",
-    "email": "info@ems-us.net",
-    "number": "(260) 637-9414",
-    "Main Location": "46748",
-    "Category": "Home Services",
-    "Specialty": "Mold, asbestos, and lead removal.",
-    "Service_Area": "Northeast Indiana",
-    "Testimonial": "Environmental cleanup and remediation services since 1990.",
-    "Rating": 4
-  },
-  {
     "Company": "Farmers Insurance",
     "Contact": "Rob Glasper",
     "email": "rglasper@farmersagent.com",
@@ -276,18 +70,6 @@
     "Specialty": "Home and auto insurance.",
     "Service_Area": "Huntertown",
     "Testimonial": "He helped me compare insurance quotes and lower my insurance costs.",
-    "Rating": 5
-  },
-  {
-    "Company": "Community State Bank",
-    "Contact": "Leo Phillips",
-    "email": "leop@csbemail.com",
-    "number": "(260) 402-4284",
-    "Main Location": "46845",
-    "Category": "Mortgage Lender",
-    "Specialty": "Mortgage and business financing. Contact Leo for current loan programs and local assistance options.",
-    "Service_Area": "Northeast Indiana",
-    "Testimonial": "Works well with investors.",
     "Rating": 5
   },
   {
@@ -303,30 +85,6 @@
     "Rating": 5
   },
   {
-    "Company": "J&Z Lawn-care and Landscaping",
-    "Contact": "Jake & Josh (owners)",
-    "email": "",
-    "number": "(260) 615-5156",
-    "Main Location": "46748",
-    "Category": "Landscaping",
-    "Specialty": "Lawn mowing, landscape design and installation, yard repairs, and grading.",
-    "Service_Area": "Huntertown (extends into adjacent Fort Wayne neighborhoods)",
-    "Testimonial": "Clear communication, punctual arrivals, and quality work.",
-    "Rating": 5
-  },
-  {
-    "Company": "Todd Spade Heating & Cooling",
-    "Contact": "Todd Spade",
-    "email": "",
-    "number": "(260) 625-5300",
-    "Main Location": "46814",
-    "Category": "HVAC",
-    "Specialty": "Heating and air conditioning service, repairs, and installation.",
-    "Service_Area": "Fort Wayne",
-    "Testimonial": "I recommend Todd for being professional and fair.",
-    "Rating": 5
-  },
-  {
     "Company": "Remodel Fort Wayne, LLC",
     "Contact": "Jason Francisco",
     "email": "jason@remodelfortwayne.com",
@@ -337,53 +95,5 @@
     "Service_Area": "Fort Wayne and surrounding areas",
     "Testimonial": "",
     "ID": "remodel-fort-wayne-jason-francisco"
-  },
-  {
-    "Company": "Centurion Land Title",
-    "Contact": "Service Team",
-    "email": "",
-    "number": "(260) 755-4224",
-    "Main Location": "46825",
-    "Category": "Title Company",
-    "Specialty": "Title and closing services for real estate transactions.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "",
-    "ID": "centurion-land-title-fort-wayne"
-  },
-  {
-    "Company": "Trademark Title, Inc.",
-    "Contact": "Service Team",
-    "email": "",
-    "number": "(260) 490-9500",
-    "Main Location": "Fort Wayne",
-    "Category": "Title Company",
-    "Specialty": "Title and closing services for home purchases, sales, and refinances.",
-    "Service_Area": "Fort Wayne and surrounding areas",
-    "Testimonial": "",
-    "ID": "trademark-title-fort-wayne"
-  },
-  {
-    "Company": "MidWest America Federal Credit Union",
-    "Contact": "Deborah Proebstle",
-    "email": "dproebstle@mwafcu.org",
-    "number": "(260) 450-5033",
-    "Main Location": "Fort Wayne",
-    "Category": "Mortgage Lender",
-    "Specialty": "Residential mortgage lending. Contact Deborah to discuss available loan options.",
-    "Service_Area": "Fort Wayne area",
-    "Testimonial": "",
-    "ID": "midwest-america-fcu-deborah-proebstle"
-  },
-  {
-    "Company": "Fidelity National Title",
-    "Contact": "Service Team",
-    "email": "",
-    "number": "(574) 268-0065",
-    "Main Location": "46580",
-    "Category": "Title Company",
-    "Specialty": "Title insurance and real estate closing services through the Warsaw office.",
-    "Service_Area": "Warsaw and surrounding areas",
-    "Testimonial": "",
-    "ID": "fidelity-national-title-warsaw"
   }
 ]
