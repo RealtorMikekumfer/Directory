@@ -325,5 +325,65 @@
     "Service_Area": "Fort Wayne",
     "Testimonial": "I recommend Todd for being professional and fair.",
     "Rating": 5
+  },
+  {
+    "Company": "Remodel Fort Wayne, LLC",
+    "Contact": "Jason Francisco",
+    "email": "jason@remodelfortwayne.com",
+    "number": "",
+    "Main Location": "46802",
+    "Category": "Home Services",
+    "Specialty": "Home remodeling and contractor matching for kitchens, bathrooms, basements, and other renovation projects.",
+    "Service_Area": "Fort Wayne and surrounding areas",
+    "Testimonial": "",
+    "ID": "remodel-fort-wayne-jason-francisco"
+  },
+  {
+    "Company": "Centurion Land Title",
+    "Contact": "Service Team",
+    "email": "",
+    "number": "(260) 755-4224",
+    "Main Location": "46825",
+    "Category": "Title Company",
+    "Specialty": "Title and closing services for real estate transactions.",
+    "Service_Area": "Fort Wayne area",
+    "Testimonial": "",
+    "ID": "centurion-land-title-fort-wayne"
+  },
+  {
+    "Company": "Trademark Title, Inc.",
+    "Contact": "Service Team",
+    "email": "",
+    "number": "(260) 490-9500",
+    "Main Location": "Fort Wayne",
+    "Category": "Title Company",
+    "Specialty": "Title and closing services for home purchases, sales, and refinances.",
+    "Service_Area": "Fort Wayne and surrounding areas",
+    "Testimonial": "",
+    "ID": "trademark-title-fort-wayne"
+  },
+  {
+    "Company": "MidWest America Federal Credit Union",
+    "Contact": "Deborah Proebstle",
+    "email": "dproebstle@mwafcu.org",
+    "number": "(260) 450-5033",
+    "Main Location": "Fort Wayne",
+    "Category": "Mortgage Lender",
+    "Specialty": "Residential mortgage lending. Contact Deborah to discuss available loan options.",
+    "Service_Area": "Fort Wayne area",
+    "Testimonial": "",
+    "ID": "midwest-america-fcu-deborah-proebstle"
+  },
+  {
+    "Company": "Fidelity National Title",
+    "Contact": "Service Team",
+    "email": "",
+    "number": "(574) 268-0065",
+    "Main Location": "46580",
+    "Category": "Title Company",
+    "Specialty": "Title insurance and real estate closing services through the Warsaw office.",
+    "Service_Area": "Warsaw and surrounding areas",
+    "Testimonial": "",
+    "ID": "fidelity-national-title-warsaw"
   }
 ]
