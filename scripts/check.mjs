@@ -30,7 +30,7 @@ for(const [company,id] of [['VSI Home Lending','vsi-home-lending-dave-gibbson'],
 assert.equal(h.group({Company:'Hamiltons Handyman',Category:'Home Services'}),'Handyman');
 assert.equal(h.group({Company:'Farmers Insurance',Category:'Home Services'}),'Insurance');
 assert.equal(new Set(rows.map(h.idFor)).size,rows.length,'Contact deep-link IDs must be unique');
-for(const file of ['index.html','editor.html']){const html=fs.readFileSync(`dist/${file}`,'utf8');for(const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)){const path=match[1];if(/^(https?:|tel:|sms:|mailto:|\.\/)/.test(path))continue;assert(fs.existsSync(`dist/${path}`),`Missing asset: ${path}`);}}
+for(const file of ['index.html','editor.html']){const html=fs.readFileSync(`dist/${file}`,'utf8');for(const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)){const path=match[1].split('?')[0];if(/^(https?:|tel:|sms:|mailto:|\.\/)/.test(path))continue;assert(fs.existsSync(`dist/${path}`),`Missing asset: ${path}`);}}
 const page=fs.readFileSync('dist/index.html','utf8');assert(!page.includes('michaelkumfer@exprealty.com'));assert(!page.includes('tel:+12603541216'),'Michael contact links must open a text');assert(page.includes('mailto:kumferrealestate@gmail.com'));
 console.log(`PASS: ${rows.length} providers; unique contact links; valid assets and scripts; contact safety and category checks.`);
 
